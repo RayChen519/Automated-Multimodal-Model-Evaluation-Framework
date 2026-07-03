@@ -1,0 +1,26 @@
+# Qwen3-VL-4B Evaluation Framework Dependencies
+# =============================================
+
+# Core ML framework
+torch>=2.0.0
+transformers>=4.45.0
+
+# vLLM for model serving
+vllm>=0.6.0
+
+# OpenAI client (for API communication)
+openai>=1.0.0
+
+# HTTP and API
+requests>=2.28.0
+httpx>=0.24.0
+
+# Image processing
+Pillow>=10.0.0
+qwen-vl-utils>=0.0.10
+
+# Data handling
+datasets>=3.0.0
+
+# Utilities
+tiktoken>=0.5.0
